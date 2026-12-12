@@ -29,4 +29,4 @@ pytest
 
 ## Questions
 
-None yet.
+- [B1 — Calling a model from an async Telegram bot](questions/B1-async-model-call/README.md)
