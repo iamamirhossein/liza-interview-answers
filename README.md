@@ -32,3 +32,4 @@ pip install httpx   # the packages listed under `dependencies` in pyproject.toml
 - [B2 — Detect the language of a text](questions/B2-detect-lang/README.md)
 - [B3 — A system prompt that answers in the user's language](questions/B3-system-prompt/README.md)
 - [C1 — Translate into Armenian](questions/C1-translate-to-armenian/README.md)
+- [C2 — Translate into Armenian](questions/C2-translate-to-armenian/README.md)
