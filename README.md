@@ -34,3 +34,8 @@ pip install httpx   # the packages listed under `dependencies` in pyproject.toml
 - [C1 — Translate into Armenian](questions/C1-translate-to-armenian/README.md)
 - [C2 — Translate into Armenian](questions/C2-translate-to-armenian/README.md)
 - [C3 — Answer in Armenian](questions/C3-answer-in-armenian/README.md)
+
+## AI usage
+
+How I used Claude Code, and what in each answer is mine and what came from the AI:
+[ai-usage/README.md](ai-usage/README.md).
