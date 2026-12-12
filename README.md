@@ -6,25 +6,24 @@ needs an API). Everything is kept short and simple so it reads fast.
 ## Layout
 
 ```text
-questions/<ID>-<slug>/   one folder per question: README.md (question + answer), solution.py, tests
+questions/<ID>-<slug>/   one folder per question: README.md (question + answer), a short solution.py
 ai-usage/                how I used AI (Claude Code), and for which questions
 docs/adr/                the few decisions behind this repo
 ```
 
-## Run
+## Setup
 
 With [uv](https://github.com/astral-sh/uv):
 
 ```sh
-uv run pytest
+uv sync
 ```
 
 Or with plain pip:
 
 ```sh
 python -m venv .venv && . .venv/bin/activate
-pip install pytest   # plus the packages listed under `dependencies` in pyproject.toml
-pytest
+pip install httpx   # the packages listed under `dependencies` in pyproject.toml
 ```
 
 ## Questions
