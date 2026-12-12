@@ -4,7 +4,9 @@ version = "0.1.0"
 description = "Answers to Liza Studio's interview questions"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "httpx>=0.29.0",
+]
 
 [dependency-groups]
 dev = ["pytest"]
