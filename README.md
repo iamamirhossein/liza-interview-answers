@@ -29,3 +29,4 @@ pip install httpx   # the packages listed under `dependencies` in pyproject.toml
 ## Questions
 
 - [B1 — Calling a model from an async Telegram bot](questions/B1-async-model-call/README.md)
+- [B2 — Detect the language of a text](questions/B2-detect-lang/README.md)
