@@ -8,12 +8,5 @@ dependencies = [
     "httpx>=0.29.0",
 ]
 
-[dependency-groups]
-dev = ["pytest"]
-
 [tool.uv]
 package = false  # a set of answers, not an installable package
-
-[tool.pytest.ini_options]
-testpaths = ["questions"]
-addopts = "--import-mode=importlib"
