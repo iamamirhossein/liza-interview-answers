@@ -1,0 +1,17 @@
+[project]
+name = "liza-interview-answers"
+version = "0.1.0"
+description = "Answers to Liza Studio's interview questions"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false  # a set of answers, not an installable package
+
+[tool.pytest.ini_options]
+testpaths = ["questions"]
+addopts = "--import-mode=importlib"
